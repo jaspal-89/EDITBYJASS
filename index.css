@@ -231,3 +231,11 @@ html,body{max-width:100%;overflow-x:clip}section{scroll-margin-top:82px}nav{top:
 
 @media(max-width:420px){nav a,nav .cta{padding-inline:6px;font-size:10px;gap:3px}}@media(max-width:340px){nav a,nav .cta{padding-inline:4px;font-size:9px}}
 #react-root{display:contents}
+
+/* Keep the existing entry and reveal effects, but make content available sooner. */
+@media (prefers-reduced-motion:no-preference){
+ .portfolio-gate{transition-duration:.45s,.45s;-webkit-transition-duration:.45s,.45s}
+ .gate-panel{transition-duration:.4s,.4s}
+ .hero.hero-reveal .portrait,.hero.hero-reveal h1,.hero.hero-reveal .intro{animation-duration:.6s;animation-delay:0s}
+ .reveal{transition-duration:.4s,.45s}
+}
